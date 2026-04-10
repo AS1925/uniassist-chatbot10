@@ -1,0 +1,7 @@
+project_id = "jimapgsfkflantwkkryu"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.admin-command]
+verify_jwt = false
